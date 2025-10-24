@@ -1,0 +1,49 @@
+
+
+# 1. BÍ MẬT (QUAN TRỌNG NHẤT)
+# -------------------------------------------------------------------
+.env
+.env.*
+
+# 2. THƯ MỤC MÔI TRƯỜNG ẢO
+# -------------------------------------------------------------------
+# Bỏ qua thư mục môi trường ảo (thư viện cài bằng pip)
+venv/
+env/
+.venv/
+.env/
+
+# 3. PYTHON CACHE & ARTIFACTS
+# -------------------------------------------------------------------
+# Bỏ qua các file cache và bytecode do Python tự tạo ra
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 4. CẤU HÌNH IDE / TRÌNH CHỈNH SỬA
+# -------------------------------------------------------------------
+# Bỏ qua các file cấu hình riêng của từng máy
+.vscode/
+.idea/
+*.sublime-workspace
+
+# 5. FILE HỆ THỐNG CỦA HỆ ĐIỀU HÀNH
+# -------------------------------------------------------------------
+# Bỏ qua file rác của macOS
+.DS_Store
+# Bỏ qua file rác của Windows
+Thumbs.db
+Desktop.ini
+
+# 6. LOGS
+# -------------------------------------------------------------------
+# Bỏ qua các file log tự tạo
+*.log
+logs/
+
+# 7. CÁC THƯ MỤC BUILD/DISTRIBUTE
+# -------------------------------------------------------------------
+build/
+dist/
+*.egg-info/
