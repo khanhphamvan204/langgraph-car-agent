@@ -64,7 +64,10 @@ def analyze_car_node(state: CarAnalysisState) -> CarAnalysisState:
     missing_fields = []
     required_fields = {
         "car_model": "tên xe/model",
-        "year": "năm sản xuất"
+        "year": "năm sản xuất",
+        "mileage": "số km đã đi",
+        "condition": "tình trạng",
+        "damages": "hư hỏng"
     }
     
     for field, field_name in required_fields.items():
